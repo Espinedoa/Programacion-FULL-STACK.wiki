@@ -11,6 +11,12 @@
 * Redistribución de tareas.
 * Evacuación de dudas.
 
+# Minuta de encuentro: Fecha: 25-10-2022 
+
+* Cierre de sprint 0
+* Evacuación de dudas
+* Organización para encarar sprint 1
+
 
 
 
