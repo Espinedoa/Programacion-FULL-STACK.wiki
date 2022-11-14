@@ -26,7 +26,7 @@
 # Minuta de encuentro: Fecha: 13-11-2022 
 
 * Cierre de sprint 1
-* Definición de cierre de spront
+* Definición de cierre de sprint
 * Contratación de hosting y Dominio.
 * Distribución de actividades 
 
